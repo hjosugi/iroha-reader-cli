@@ -3,6 +3,16 @@
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and this project uses [semantic versioning](https://semver.org/).
 
+## [0.14.4-alpha.1] - 2026-12-26
+
+### Security
+
+- `pypdf` moves to 7.2.0.
+
+### Changed
+
+- Refresh locked Python dependencies and CI actions.
+
 ## [0.14.3] - 2026-10-24
 
 - Update the reviewed dependencies and retain the recorded security compatibility fixes.
